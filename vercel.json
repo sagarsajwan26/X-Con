@@ -1,0 +1,6 @@
+{
+  "buildCommand": "contentlayer2 build && next build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "installCommand": "npm install"
+}
