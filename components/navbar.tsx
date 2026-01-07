@@ -8,7 +8,7 @@ import { Logo } from "./logo";
 import { cn } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 
-const navbarItems = [
+const navbarItems: { name: string; path: string }[] = [
 ];
 
 const Navbar = (): React.ReactNode => {
